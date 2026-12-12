@@ -1,15 +1,15 @@
 {
     "modelo":  "TEO3000-R3",
-    "versao":  "v1.0.146",
+    "versao":  "v1.0.148",
     "data":  "2026-12-12",
-    "notas":  "Numero de serie sem dois-pontos",
+    "notas":  "Botoes Reiniciar e Desligar na aba Sobre",
     "firmware":  {
-                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.146/firmware.bin",
-                     "tamanho":  3169728,
-                     "sha256":  "5cc50403753b824dbad361ca1cbc3787456d2788ef0da70c4d40d0a9509001cc"
+                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.148/firmware.bin",
+                     "tamanho":  3171824,
+                     "sha256":  "f0de2623717f751b42940ae8f86148f73ac294f9fe5de826895f0876a4190ab1"
                  },
     "arquivos":  {
-                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.146/arquivos.bin",
+                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.148/arquivos.bin",
                      "tamanho":  1048576,
                      "sha256":  "674cc2d681df4a29a6d3419de4db50caad8150ef1927b20f8be5ccb0bf631621"
                  }
