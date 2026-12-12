@@ -1,15 +1,15 @@
 {
     "modelo":  "TEO3000-R3",
-    "versao":  "v1.0.144",
+    "versao":  "v1.0.145",
     "data":  "2026-12-12",
-    "notas":  "A tela nao pisca mais durante a atualizacao",
+    "notas":  "Numero de serie na aba Sobre",
     "firmware":  {
-                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.144/firmware.bin",
-                     "tamanho":  3169568,
-                     "sha256":  "14f26845d2e9caa99a0d48d30622e9686988fce5d6184d2399d5ce1d38c520eb"
+                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.145/firmware.bin",
+                     "tamanho":  3169680,
+                     "sha256":  "7ed4f8977cd9dd15c7b0b9b177e8baece5720e35d3fb6a29ecdce95ebc349de3"
                  },
     "arquivos":  {
-                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.144/arquivos.bin",
+                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.145/arquivos.bin",
                      "tamanho":  1048576,
                      "sha256":  "674cc2d681df4a29a6d3419de4db50caad8150ef1927b20f8be5ccb0bf631621"
                  }
