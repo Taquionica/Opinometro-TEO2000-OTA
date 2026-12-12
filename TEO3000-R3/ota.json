@@ -1,0 +1,16 @@
+{
+    "modelo":  "TEO3000-R3",
+    "versao":  "v1.0.140",
+    "data":  "2026-12-12",
+    "notas":  "Localizacao do aparelho no mapa",
+    "firmware":  {
+                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.140/firmware.bin",
+                     "tamanho":  3168304,
+                     "sha256":  "e1d66be8484f3cb3e8f0f7f8a3cac4b49295388c67bcad86001a2eac082bcd3c"
+                 },
+    "arquivos":  {
+                     "url":  "https://raw.githubusercontent.com/Taquionica/Opinometro-TEO2000-OTA/main/TEO3000-R3/v1.0.140/arquivos.bin",
+                     "tamanho":  1048576,
+                     "sha256":  "674cc2d681df4a29a6d3419de4db50caad8150ef1927b20f8be5ccb0bf631621"
+                 }
+}
